@@ -2,14 +2,14 @@
   <button
     @click="$emit('click')"
     :class="[
-      'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium transition-all',
+      'w-full flex items-center gap-xs px-sm py-xxs rounded text-sm font-medium transition-all',
       active
-        ? 'bg-brand-50 text-brand-600'
-        : 'text-gray-500 hover:bg-gray-50 hover:text-gray-700'
+        ? 'bg-blue-1 text-blue-6'
+        : 'text-neutral-textSub hover:bg-neutral-fillTert hover:text-neutral-text'
     ]"
   >
     <svg
-      :class="['w-4 h-4 flex-shrink-0', active ? 'text-brand-500' : 'text-gray-400']"
+      :class="['w-4 h-4 flex-shrink-0', active ? 'text-blue-6' : 'text-neutral-textTert']"
       fill="none" stroke="currentColor" viewBox="0 0 24 24"
       v-html="item.icon"
     />
